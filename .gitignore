@@ -1,0 +1,29 @@
+# Android / Gradle
+*.iml
+.gradle/
+build/
+**/build/
+local.properties
+/captures
+.externalNativeBuild
+.cxx
+
+# IDE
+/.idea/
+*.ipr
+*.iws
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.apk
+*.ap_
+*.aab
+output.json
+
+# Secrets (never commit)
+*.jks
+*.keystore
+google-services.json
